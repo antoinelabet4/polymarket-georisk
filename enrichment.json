@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T14:57:31.451Z",
+  "timestamp": "2026-11-29T22:02:52.970Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -39,8 +39,8 @@
         },
         {
           "title": "Russia x Ukraine ceasefire in 2026?",
-          "prob": 0.04353950905500044,
-          "contrib": 25.8,
+          "prob": 0.0396792266983586,
+          "contrib": 25.9,
           "severity": "peace",
           "source": "manifold"
         },
@@ -84,8 +84,8 @@
         },
         {
           "title": "Russia x Ukraine ceasefire in 2026?",
-          "prob": 0.04353950905500044,
-          "contrib": 25.8,
+          "prob": 0.0396792266983586,
+          "contrib": 25.9,
           "severity": "peace",
           "source": "manifold"
         },
