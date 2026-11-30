@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T03:54:32.931Z",
+  "timestamp": "2026-11-30T14:51:02.695Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -11,6 +11,127 @@
     }
   },
   "countries": {
+    "Iran": {
+      "score": 100,
+      "acled_score": 0,
+      "manifold_score": 100,
+      "manifold_markets": [
+        {
+          "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
+          "prob": 0.6360675360376865,
+          "contrib": 152.7,
+          "severity": "catastrophic",
+          "source": "manifold"
+        },
+        {
+          "title": "US x Iran permanent peace deal by December 31 ? [Not Polymarket]",
+          "prob": 0.11924473737747755,
+          "contrib": 23.8,
+          "severity": "peace",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US and Iran be at war on January 1st, 2027?",
+          "prob": 0.7792732486802877,
+          "contrib": 21,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "What lasting peace deal will come first? Russia's or Iran's?",
+          "prob": 0.24946761140097437,
+          "contrib": 20.3,
+          "severity": "peace",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US and Iran be at war on January 1st, 2027?",
+          "prob": 0.7376150162611165,
+          "contrib": 19.9,
+          "severity": "conflict",
+          "source": "manifold"
+        }
+      ],
+      "sources": [
+        "Manifold"
+      ]
+    },
+    "Israel": {
+      "score": 100,
+      "acled_score": 0,
+      "manifold_score": 100,
+      "manifold_markets": [
+        {
+          "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
+          "prob": 0.6360675360376865,
+          "contrib": 152.7,
+          "severity": "catastrophic",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
+          "prob": 0.5531766442898496,
+          "contrib": 14.9,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "Assembly of  Experts hit by US or Israeli attack in 2026 and at least one cleric dies",
+          "prob": 0.053038714866096744,
+          "contrib": 0.4,
+          "severity": "geo",
+          "source": "manifold"
+        }
+      ],
+      "sources": [
+        "Manifold"
+      ]
+    },
+    "United States": {
+      "score": 100,
+      "acled_score": 0,
+      "manifold_score": 100,
+      "manifold_markets": [
+        {
+          "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
+          "prob": 0.6360675360376865,
+          "contrib": 152.7,
+          "severity": "catastrophic",
+          "source": "manifold"
+        },
+        {
+          "title": "US x Iran permanent peace deal by December 31 ? [Not Polymarket]",
+          "prob": 0.11924473737747755,
+          "contrib": 23.8,
+          "severity": "peace",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US and Iran be at war on January 1st, 2027?",
+          "prob": 0.7792732486802877,
+          "contrib": 21,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US and Iran be at war on January 1st, 2027?",
+          "prob": 0.7376150162611165,
+          "contrib": 19.9,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
+          "prob": 0.5531766442898496,
+          "contrib": 14.9,
+          "severity": "conflict",
+          "source": "manifold"
+        }
+      ],
+      "sources": [
+        "Manifold"
+      ]
+    },
     "Ukraine": {
       "score": 100,
       "acled_score": 0,
@@ -94,127 +215,6 @@
           "prob": 0.15000000000000005,
           "contrib": 23,
           "severity": "peace",
-          "source": "manifold"
-        }
-      ],
-      "sources": [
-        "Manifold"
-      ]
-    },
-    "Iran": {
-      "score": 100,
-      "acled_score": 0,
-      "manifold_score": 100,
-      "manifold_markets": [
-        {
-          "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
-          "prob": 0.5528947994286842,
-          "contrib": 132.7,
-          "severity": "catastrophic",
-          "source": "manifold"
-        },
-        {
-          "title": "US x Iran permanent peace deal by December 31 ? [Not Polymarket]",
-          "prob": 0.11924473737747755,
-          "contrib": 23.8,
-          "severity": "peace",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7792732486802877,
-          "contrib": 21,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
-          "title": "What lasting peace deal will come first? Russia's or Iran's?",
-          "prob": 0.24946761140097437,
-          "contrib": 20.3,
-          "severity": "peace",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7376150162611165,
-          "contrib": 19.9,
-          "severity": "conflict",
-          "source": "manifold"
-        }
-      ],
-      "sources": [
-        "Manifold"
-      ]
-    },
-    "Israel": {
-      "score": 100,
-      "acled_score": 0,
-      "manifold_score": 100,
-      "manifold_markets": [
-        {
-          "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
-          "prob": 0.5528947994286842,
-          "contrib": 132.7,
-          "severity": "catastrophic",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.6224935865849163,
-          "contrib": 16.8,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
-          "title": "Assembly of  Experts hit by US or Israeli attack in 2026 and at least one cleric dies",
-          "prob": 0.053038714866096744,
-          "contrib": 0.4,
-          "severity": "geo",
-          "source": "manifold"
-        }
-      ],
-      "sources": [
-        "Manifold"
-      ]
-    },
-    "United States": {
-      "score": 100,
-      "acled_score": 0,
-      "manifold_score": 100,
-      "manifold_markets": [
-        {
-          "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
-          "prob": 0.5528947994286842,
-          "contrib": 132.7,
-          "severity": "catastrophic",
-          "source": "manifold"
-        },
-        {
-          "title": "US x Iran permanent peace deal by December 31 ? [Not Polymarket]",
-          "prob": 0.11924473737747755,
-          "contrib": 23.8,
-          "severity": "peace",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7792732486802877,
-          "contrib": 21,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7376150162611165,
-          "contrib": 19.9,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.6224935865849163,
-          "contrib": 16.8,
-          "severity": "conflict",
           "source": "manifold"
         }
       ],
