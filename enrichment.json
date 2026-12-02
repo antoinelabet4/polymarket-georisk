@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T01:02:44.231Z",
+  "timestamp": "2026-12-02T23:46:02.799Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -31,6 +31,13 @@
           "source": "manifold"
         },
         {
+          "title": "Will the US and Iran be at war on January 1st, 2027?",
+          "prob": 0.7699625345570013,
+          "contrib": 20.8,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
           "title": "What lasting peace deal will come first? Russia's or Iran's?",
           "prob": 0.24946761140097437,
           "contrib": 20.3,
@@ -39,15 +46,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.6772236223610256,
-          "contrib": 18.3,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.6604842261621707,
-          "contrib": 17.8,
+          "prob": 0.7499999999999999,
+          "contrib": 20.2,
           "severity": "conflict",
           "source": "manifold"
         }
@@ -108,15 +108,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.6772236223610256,
-          "contrib": 18.3,
+          "prob": 0.7699625345570013,
+          "contrib": 20.8,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.6604842261621707,
-          "contrib": 17.8,
+          "prob": 0.7499999999999999,
+          "contrib": 20.2,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -152,16 +152,16 @@
           "source": "manifold"
         },
         {
-          "title": "Russia x Ukraine ceasefire agreement by Dec 31? [Polymarket]",
-          "prob": 0.03566333808844527,
+          "title": "Russia x Ukraine ceasefire in 2026?",
+          "prob": 0.03540856559871636,
           "contrib": 26,
           "severity": "peace",
           "source": "manifold"
         },
         {
-          "title": "Russia x Ukraine ceasefire in 2026?",
-          "prob": 0.0396792266983586,
-          "contrib": 25.9,
+          "title": "Russia x Ukraine ceasefire agreement by Dec 31? [Polymarket]",
+          "prob": 0.03566333808844527,
+          "contrib": 26,
           "severity": "peace",
           "source": "manifold"
         },
@@ -197,16 +197,16 @@
           "source": "manifold"
         },
         {
-          "title": "Russia x Ukraine ceasefire agreement by Dec 31? [Polymarket]",
-          "prob": 0.03566333808844527,
+          "title": "Russia x Ukraine ceasefire in 2026?",
+          "prob": 0.03540856559871636,
           "contrib": 26,
           "severity": "peace",
           "source": "manifold"
         },
         {
-          "title": "Russia x Ukraine ceasefire in 2026?",
-          "prob": 0.0396792266983586,
-          "contrib": 25.9,
+          "title": "Russia x Ukraine ceasefire agreement by Dec 31? [Polymarket]",
+          "prob": 0.03566333808844527,
+          "contrib": 26,
           "severity": "peace",
           "source": "manifold"
         },
