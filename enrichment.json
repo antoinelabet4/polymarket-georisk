@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T23:46:02.799Z",
+  "timestamp": "2026-12-03T23:28:22.412Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -32,8 +32,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7699625345570013,
-          "contrib": 20.8,
+          "prob": 0.7629323836613169,
+          "contrib": 20.6,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -108,8 +108,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7699625345570013,
-          "contrib": 20.8,
+          "prob": 0.7629323836613169,
+          "contrib": 20.6,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -229,8 +229,8 @@
       "manifold_markets": [
         {
           "title": "Will China invade Taiwan by 2035?",
-          "prob": 0.3690882874455302,
-          "contrib": 18.5,
+          "prob": 0.3790551113196714,
+          "contrib": 19,
           "severity": "major_war",
           "source": "manifold"
         },
@@ -274,8 +274,8 @@
       "manifold_markets": [
         {
           "title": "Will China invade Taiwan by 2035?",
-          "prob": 0.3690882874455302,
-          "contrib": 18.5,
+          "prob": 0.3790551113196714,
+          "contrib": 19,
           "severity": "major_war",
           "source": "manifold"
         },
