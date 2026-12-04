@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T23:28:22.412Z",
+  "timestamp": "2026-12-04T12:43:58.703Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -336,8 +336,8 @@
       "manifold_markets": [
         {
           "title": "Will Trump attack Cuba by the end of his term?",
-          "prob": 0.7650411076807528,
-          "contrib": 6.1,
+          "prob": 0.8,
+          "contrib": 6.4,
           "severity": "geo",
           "source": "manifold"
         }
