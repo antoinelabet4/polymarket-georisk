@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T21:05:30.175Z",
+  "timestamp": "2026-12-06T02:56:20.367Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -347,14 +347,14 @@
       ]
     },
     "Ethiopia": {
-      "score": 6,
+      "score": 5,
       "acled_score": 0,
-      "manifold_score": 6,
+      "manifold_score": 5,
       "manifold_markets": [
         {
           "title": "Will armed conflict break out between Ethiopia and Eritrea by December 31, 2026?",
-          "prob": 0.7534040074211508,
-          "contrib": 6,
+          "prob": 0.5643536192085563,
+          "contrib": 4.5,
           "severity": "geo",
           "source": "manifold"
         }
@@ -364,14 +364,14 @@
       ]
     },
     "Eritrea": {
-      "score": 6,
+      "score": 5,
       "acled_score": 0,
-      "manifold_score": 6,
+      "manifold_score": 5,
       "manifold_markets": [
         {
           "title": "Will armed conflict break out between Ethiopia and Eritrea by December 31, 2026?",
-          "prob": 0.7534040074211508,
-          "contrib": 6,
+          "prob": 0.5643536192085563,
+          "contrib": 4.5,
           "severity": "geo",
           "source": "manifold"
         }
