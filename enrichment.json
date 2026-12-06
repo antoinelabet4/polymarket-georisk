@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T11:24:54.293Z",
+  "timestamp": "2026-12-06T19:48:14.097Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -32,8 +32,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7632161008850875,
-          "contrib": 20.6,
+          "prob": 0.7691533877665424,
+          "contrib": 20.8,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -108,8 +108,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7632161008850875,
-          "contrib": 20.6,
+          "prob": 0.7691533877665424,
+          "contrib": 20.8,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -347,14 +347,14 @@
       ]
     },
     "Ethiopia": {
-      "score": 5,
+      "score": 4,
       "acled_score": 0,
-      "manifold_score": 5,
+      "manifold_score": 4,
       "manifold_markets": [
         {
           "title": "Will armed conflict break out between Ethiopia and Eritrea by December 31, 2026?",
-          "prob": 0.5643536192085563,
-          "contrib": 4.5,
+          "prob": 0.555865693362265,
+          "contrib": 4.4,
           "severity": "geo",
           "source": "manifold"
         }
@@ -364,14 +364,14 @@
       ]
     },
     "Eritrea": {
-      "score": 5,
+      "score": 4,
       "acled_score": 0,
-      "manifold_score": 5,
+      "manifold_score": 4,
       "manifold_markets": [
         {
           "title": "Will armed conflict break out between Ethiopia and Eritrea by December 31, 2026?",
-          "prob": 0.5643536192085563,
-          "contrib": 4.5,
+          "prob": 0.555865693362265,
+          "contrib": 4.4,
           "severity": "geo",
           "source": "manifold"
         }
