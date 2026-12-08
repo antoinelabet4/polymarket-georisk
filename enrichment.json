@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T11:35:13.508Z",
+  "timestamp": "2026-12-08T22:59:56.319Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -32,7 +32,7 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7688076845120814,
+          "prob": 0.7695080299780797,
           "contrib": 20.8,
           "severity": "conflict",
           "source": "manifold"
@@ -108,7 +108,7 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7688076845120814,
+          "prob": 0.7695080299780797,
           "contrib": 20.8,
           "severity": "conflict",
           "source": "manifold"
@@ -336,8 +336,8 @@
       "manifold_markets": [
         {
           "title": "Will Trump attack Cuba by the end of his term?",
-          "prob": 0.7460259992737134,
-          "contrib": 6,
+          "prob": 0.7781946834663012,
+          "contrib": 6.2,
           "severity": "geo",
           "source": "manifold"
         }
