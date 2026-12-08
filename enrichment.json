@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:16:24.082Z",
+  "timestamp": "2026-12-08T11:35:13.508Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -421,7 +421,7 @@
       "manifold_markets": [
         {
           "title": "Will Hamas actually disarm in 2026?",
-          "prob": 0.05066863358024868,
+          "prob": 0.049899459422294956,
           "contrib": 0.4,
           "severity": "geo",
           "source": "manifold"
