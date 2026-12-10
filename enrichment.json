@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T23:01:28.365Z",
+  "timestamp": "2026-12-10T12:44:48.128Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -250,8 +250,8 @@
         },
         {
           "title": "Will China invade any territory of Taiwan before Trump leaves office?",
-          "prob": 0.2758733808828078,
-          "contrib": 13.8,
+          "prob": 0.25703811161617235,
+          "contrib": 12.9,
           "severity": "major_war",
           "source": "manifold"
         },
@@ -295,8 +295,8 @@
         },
         {
           "title": "Will China invade any territory of Taiwan before Trump leaves office?",
-          "prob": 0.2758733808828078,
-          "contrib": 13.8,
+          "prob": 0.25703811161617235,
+          "contrib": 12.9,
           "severity": "major_war",
           "source": "manifold"
         },
