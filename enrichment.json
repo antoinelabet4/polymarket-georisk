@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T06:21:28.262Z",
+  "timestamp": "2026-12-12T00:06:48.415Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -32,8 +32,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7734220926437617,
-          "contrib": 20.9,
+          "prob": 0.7996097272419842,
+          "contrib": 21.6,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -108,8 +108,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7734220926437617,
-          "contrib": 20.9,
+          "prob": 0.7996097272419842,
+          "contrib": 21.6,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -159,16 +159,16 @@
           "source": "manifold"
         },
         {
-          "title": "Russia x Ukraine ceasefire agreement by Dec 31? [Polymarket]",
-          "prob": 0.03566333808844527,
-          "contrib": 26,
+          "title": "Will there be a presidential election in Ukraine, before a ceasefire between it and Russia occurs? (See description)",
+          "prob": 0.15000000000000005,
+          "contrib": 23,
           "severity": "peace",
           "source": "manifold"
         },
         {
-          "title": "Will there be a presidential election in Ukraine, before a ceasefire between it and Russia occurs? (See description)",
-          "prob": 0.15000000000000005,
-          "contrib": 23,
+          "title": "By the time a ceasefire or peace treaty between Ukraine & Russia is signed, will UA partially control Crimea?",
+          "prob": 0.28147501671927155,
+          "contrib": 19.4,
           "severity": "peace",
           "source": "manifold"
         }
@@ -204,16 +204,16 @@
           "source": "manifold"
         },
         {
-          "title": "Russia x Ukraine ceasefire agreement by Dec 31? [Polymarket]",
-          "prob": 0.03566333808844527,
-          "contrib": 26,
+          "title": "Will there be a presidential election in Ukraine, before a ceasefire between it and Russia occurs? (See description)",
+          "prob": 0.15000000000000005,
+          "contrib": 23,
           "severity": "peace",
           "source": "manifold"
         },
         {
-          "title": "Will there be a presidential election in Ukraine, before a ceasefire between it and Russia occurs? (See description)",
-          "prob": 0.15000000000000005,
-          "contrib": 23,
+          "title": "What lasting peace deal will come first? Russia's or Iran's?",
+          "prob": 0.24946761140097437,
+          "contrib": 20.3,
           "severity": "peace",
           "source": "manifold"
         }
