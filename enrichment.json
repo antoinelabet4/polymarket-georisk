@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T08:13:18.271Z",
+  "timestamp": "2026-12-16T04:03:16.089Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -32,15 +32,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7960829239230394,
-          "contrib": 21.5,
+          "prob": 0.8058966269459662,
+          "contrib": 21.8,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7582983801280937,
-          "contrib": 20.5,
+          "prob": 0.7892083160700109,
+          "contrib": 21.3,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -108,15 +108,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7960829239230394,
-          "contrib": 21.5,
+          "prob": 0.8058966269459662,
+          "contrib": 21.8,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7582983801280937,
-          "contrib": 20.5,
+          "prob": 0.7892083160700109,
+          "contrib": 21.3,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -153,8 +153,8 @@
         },
         {
           "title": "Russia x Ukraine ceasefire in 2026?",
-          "prob": 0.03234977888354335,
-          "contrib": 26.1,
+          "prob": 0.023341646389932084,
+          "contrib": 26.4,
           "severity": "peace",
           "source": "manifold"
         },
@@ -198,8 +198,8 @@
         },
         {
           "title": "Russia x Ukraine ceasefire in 2026?",
-          "prob": 0.03234977888354335,
-          "contrib": 26.1,
+          "prob": 0.023341646389932084,
+          "contrib": 26.4,
           "severity": "peace",
           "source": "manifold"
         },
