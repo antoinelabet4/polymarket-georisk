@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T02:58:07.065Z",
+  "timestamp": "2026-12-17T09:25:28.909Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -7,7 +7,7 @@
     },
     "manifold": {
       "configured": true,
-      "markets": 40
+      "markets": 39
     }
   },
   "countries": {
