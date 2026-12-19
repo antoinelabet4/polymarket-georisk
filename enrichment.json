@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T22:36:13.037Z",
+  "timestamp": "2026-12-19T01:51:28.301Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -223,21 +223,21 @@
       ]
     },
     "China": {
-      "score": 42,
+      "score": 44,
       "acled_score": 0,
-      "manifold_score": 42,
+      "manifold_score": 44,
       "manifold_markets": [
         {
           "title": "Will China invade Taiwan by 2035?",
-          "prob": 0.3790551113196714,
-          "contrib": 19,
+          "prob": 0.39930556154037955,
+          "contrib": 20,
           "severity": "major_war",
           "source": "manifold"
         },
         {
           "title": "Will China invade Taiwan before 2030?",
-          "prob": 0.2836569129235491,
-          "contrib": 14.2,
+          "prob": 0.3147809225235267,
+          "contrib": 15.7,
           "severity": "major_war",
           "source": "manifold"
         },
@@ -268,21 +268,21 @@
       ]
     },
     "Taiwan": {
-      "score": 42,
+      "score": 44,
       "acled_score": 0,
-      "manifold_score": 42,
+      "manifold_score": 44,
       "manifold_markets": [
         {
           "title": "Will China invade Taiwan by 2035?",
-          "prob": 0.3790551113196714,
-          "contrib": 19,
+          "prob": 0.39930556154037955,
+          "contrib": 20,
           "severity": "major_war",
           "source": "manifold"
         },
         {
           "title": "Will China invade Taiwan before 2030?",
-          "prob": 0.2836569129235491,
-          "contrib": 14.2,
+          "prob": 0.3147809225235267,
+          "contrib": 15.7,
           "severity": "major_war",
           "source": "manifold"
         },
