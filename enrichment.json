@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T11:32:56.339Z",
+  "timestamp": "2026-12-20T16:44:20.311Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -387,8 +387,8 @@
       "manifold_markets": [
         {
           "title": "Will India settle their Kashmir conflict with Pakistan before January 1st 2035?",
-          "prob": 0.30064053015384373,
-          "contrib": 2.4,
+          "prob": 0.24420238219772436,
+          "contrib": 2,
           "severity": "geo",
           "source": "manifold"
         }
@@ -404,8 +404,8 @@
       "manifold_markets": [
         {
           "title": "Will India settle their Kashmir conflict with Pakistan before January 1st 2035?",
-          "prob": 0.30064053015384373,
-          "contrib": 2.4,
+          "prob": 0.24420238219772436,
+          "contrib": 2,
           "severity": "geo",
           "source": "manifold"
         }
