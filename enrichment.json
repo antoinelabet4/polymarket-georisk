@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T05:51:24.750Z",
+  "timestamp": "2026-12-20T11:32:56.339Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -25,15 +25,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8200000000000001,
+          "prob": 0.8188126297481538,
           "contrib": 22.1,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8043004355031327,
-          "contrib": 21.7,
+          "prob": 0.8200000000000001,
+          "contrib": 22.1,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -101,15 +101,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8200000000000001,
+          "prob": 0.8188126297481538,
           "contrib": 22.1,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8043004355031327,
-          "contrib": 21.7,
+          "prob": 0.8200000000000001,
+          "contrib": 22.1,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -319,7 +319,7 @@
       "manifold_markets": [
         {
           "title": "Will Venezuela continue submissive to american demands in 2026?",
-          "prob": 0.9382116945919037,
+          "prob": 0.9410848730581687,
           "contrib": 7.5,
           "severity": "geo",
           "source": "manifold"
