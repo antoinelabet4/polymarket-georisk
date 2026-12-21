@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T16:33:29.033Z",
+  "timestamp": "2026-12-21T23:24:58.558Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -7,7 +7,7 @@
     },
     "manifold": {
       "configured": true,
-      "markets": 39
+      "markets": 40
     }
   },
   "countries": {
@@ -25,7 +25,7 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8195530707061024,
+          "prob": 0.8202161527339202,
           "contrib": 22.1,
           "severity": "conflict",
           "source": "manifold"
@@ -101,7 +101,7 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8195530707061024,
+          "prob": 0.8202161527339202,
           "contrib": 22.1,
           "severity": "conflict",
           "source": "manifold"
@@ -330,15 +330,22 @@
       ]
     },
     "Cuba": {
-      "score": 6,
+      "score": 9,
       "acled_score": 0,
-      "manifold_score": 6,
+      "manifold_score": 9,
       "manifold_markets": [
         {
           "title": "Will Trump attack Cuba by the end of his term?",
           "prob": 0.7781946834663012,
           "contrib": 6.2,
           "severity": "geo",
+          "source": "manifold"
+        },
+        {
+          "title": "Will United States bomb Cuba before 2030?",
+          "prob": 0.16,
+          "contrib": 4.3,
+          "severity": "conflict",
           "source": "manifold"
         }
       ],
