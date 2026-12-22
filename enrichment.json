@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T23:24:58.558Z",
+  "timestamp": "2026-12-22T05:21:03.423Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -25,15 +25,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8202161527339202,
-          "contrib": 22.1,
+          "prob": 0.8019536515681197,
+          "contrib": 21.7,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8200000000000001,
-          "contrib": 22.1,
+          "prob": 0.7707268895574678,
+          "contrib": 20.8,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -101,15 +101,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8202161527339202,
-          "contrib": 22.1,
+          "prob": 0.8019536515681197,
+          "contrib": 21.7,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8200000000000001,
-          "contrib": 22.1,
+          "prob": 0.7707268895574678,
+          "contrib": 20.8,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -343,8 +343,8 @@
         },
         {
           "title": "Will United States bomb Cuba before 2030?",
-          "prob": 0.16,
-          "contrib": 4.3,
+          "prob": 0.13293224629252223,
+          "contrib": 3.6,
           "severity": "conflict",
           "source": "manifold"
         }
