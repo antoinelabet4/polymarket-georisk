@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T13:24:09.791Z",
+  "timestamp": "2026-12-22T20:09:23.612Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -24,24 +24,24 @@
           "source": "manifold"
         },
         {
-          "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8019536515681197,
-          "contrib": 21.7,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7707268895574678,
-          "contrib": 20.8,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
           "title": "What lasting peace deal will come first? Russia's or Iran's?",
           "prob": 0.24946761140097437,
           "contrib": 20.3,
           "severity": "peace",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US and Iran be at war on January 1st, 2027?",
+          "prob": 0.690822937060934,
+          "contrib": 18.7,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US and Iran be at war on January 1st, 2027?",
+          "prob": 0.6881121224211127,
+          "contrib": 18.6,
+          "severity": "conflict",
           "source": "manifold"
         },
         {
@@ -101,15 +101,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8019536515681197,
-          "contrib": 21.7,
+          "prob": 0.690822937060934,
+          "contrib": 18.7,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7707268895574678,
-          "contrib": 20.8,
+          "prob": 0.6881121224211127,
+          "contrib": 18.6,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -428,8 +428,8 @@
       "manifold_markets": [
         {
           "title": "Will Hamas actually disarm in 2026?",
-          "prob": 0.045817535242970234,
-          "contrib": 0.4,
+          "prob": 0.041373664788031686,
+          "contrib": 0.3,
           "severity": "geo",
           "source": "manifold"
         }
