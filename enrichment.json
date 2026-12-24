@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T16:05:40.599Z",
+  "timestamp": "2026-12-24T21:47:58.389Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -25,8 +25,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.840828686294856,
-          "contrib": 22.7,
+          "prob": 0.8376658887805971,
+          "contrib": 22.6,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -101,8 +101,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.840828686294856,
-          "contrib": 22.7,
+          "prob": 0.8376658887805971,
+          "contrib": 22.6,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -153,8 +153,8 @@
         },
         {
           "title": "Will there be a presidential election in Ukraine, before a ceasefire between it and Russia occurs? (See description)",
-          "prob": 0.15000000000000005,
-          "contrib": 23,
+          "prob": 0.10610573149301558,
+          "contrib": 24.1,
           "severity": "peace",
           "source": "manifold"
         },
@@ -198,8 +198,8 @@
         },
         {
           "title": "Will there be a presidential election in Ukraine, before a ceasefire between it and Russia occurs? (See description)",
-          "prob": 0.15000000000000005,
-          "contrib": 23,
+          "prob": 0.10610573149301558,
+          "contrib": 24.1,
           "severity": "peace",
           "source": "manifold"
         },
