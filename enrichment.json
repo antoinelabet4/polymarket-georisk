@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T08:14:06.419Z",
+  "timestamp": "2026-12-24T16:05:40.599Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -25,8 +25,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8207319347806602,
-          "contrib": 22.2,
+          "prob": 0.840828686294856,
+          "contrib": 22.7,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -101,8 +101,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8207319347806602,
-          "contrib": 22.2,
+          "prob": 0.840828686294856,
+          "contrib": 22.7,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -394,8 +394,8 @@
       "manifold_markets": [
         {
           "title": "Will India settle their Kashmir conflict with Pakistan before January 1st 2035?",
-          "prob": 0.24420238219772436,
-          "contrib": 2,
+          "prob": 0.203642755966794,
+          "contrib": 1.6,
           "severity": "geo",
           "source": "manifold"
         }
@@ -411,8 +411,8 @@
       "manifold_markets": [
         {
           "title": "Will India settle their Kashmir conflict with Pakistan before January 1st 2035?",
-          "prob": 0.24420238219772436,
-          "contrib": 2,
+          "prob": 0.203642755966794,
+          "contrib": 1.6,
           "severity": "geo",
           "source": "manifold"
         }
