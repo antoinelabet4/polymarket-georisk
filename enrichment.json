@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T17:00:13.915Z",
+  "timestamp": "2026-12-25T21:54:36.503Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -25,23 +25,16 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8554964869754582,
-          "contrib": 23.1,
+          "prob": 0.8472910878000477,
+          "contrib": 22.9,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7536977805946224,
-          "contrib": 20.3,
+          "prob": 0.8298030529437146,
+          "contrib": 22.4,
           "severity": "conflict",
-          "source": "manifold"
-        },
-        {
-          "title": "What lasting peace deal will come first? Russia's or Iran's?",
-          "prob": 0.30144665427621875,
-          "contrib": 18.9,
-          "severity": "peace",
           "source": "manifold"
         },
         {
@@ -49,6 +42,13 @@
           "prob": 0.5769566756529368,
           "contrib": 15.6,
           "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "What lasting peace deal will come first? Russia's or Iran's?",
+          "prob": 0.4299999999999998,
+          "contrib": 15.4,
+          "severity": "peace",
           "source": "manifold"
         }
       ],
@@ -101,15 +101,15 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8554964869754582,
-          "contrib": 23.1,
+          "prob": 0.8472910878000477,
+          "contrib": 22.9,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.7536977805946224,
-          "contrib": 20.3,
+          "prob": 0.8298030529437146,
+          "contrib": 22.4,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -211,10 +211,10 @@
           "source": "manifold"
         },
         {
-          "title": "What lasting peace deal will come first? Russia's or Iran's?",
-          "prob": 0.30144665427621875,
-          "contrib": 18.9,
-          "severity": "peace",
+          "title": "Will a nuclear weapon be detonated in the Russia-Ukraine war?",
+          "prob": 0.06701972187981861,
+          "contrib": 16.1,
+          "severity": "catastrophic",
           "source": "manifold"
         }
       ],
