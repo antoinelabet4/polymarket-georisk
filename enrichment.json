@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T02:06:20.276Z",
+  "timestamp": "2026-12-25T09:49:47.815Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -25,7 +25,7 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8434139841111973,
+          "prob": 0.8434144943868612,
           "contrib": 22.8,
           "severity": "conflict",
           "source": "manifold"
@@ -101,7 +101,7 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8434139841111973,
+          "prob": 0.8434144943868612,
           "contrib": 22.8,
           "severity": "conflict",
           "source": "manifold"
