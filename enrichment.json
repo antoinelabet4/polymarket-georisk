@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T04:01:37.422Z",
+  "timestamp": "2026-12-27T11:33:41.825Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -7,7 +7,7 @@
     },
     "manifold": {
       "configured": true,
-      "markets": 40
+      "markets": 41
     }
   },
   "countries": {
@@ -25,8 +25,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8968493797938192,
-          "contrib": 24.2,
+          "prob": 0.8492384118657906,
+          "contrib": 22.9,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -101,8 +101,8 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.8968493797938192,
-          "contrib": 24.2,
+          "prob": 0.8492384118657906,
+          "contrib": 22.9,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -312,6 +312,30 @@
         "Manifold"
       ]
     },
+    "Cuba": {
+      "score": 13,
+      "acled_score": 0,
+      "manifold_score": 13,
+      "manifold_markets": [
+        {
+          "title": "Will United States bomb Cuba before 2030?",
+          "prob": 0.33201947124467474,
+          "contrib": 9,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "Will Trump attack Cuba by the end of his term?",
+          "prob": 0.7308711292426884,
+          "contrib": 5.8,
+          "severity": "geo",
+          "source": "manifold"
+        }
+      ],
+      "sources": [
+        "Manifold"
+      ]
+    },
     "Venezuela": {
       "score": 8,
       "acled_score": 0,
@@ -322,30 +346,6 @@
           "prob": 0.9410848730581687,
           "contrib": 7.5,
           "severity": "geo",
-          "source": "manifold"
-        }
-      ],
-      "sources": [
-        "Manifold"
-      ]
-    },
-    "Cuba": {
-      "score": 11,
-      "acled_score": 0,
-      "manifold_score": 11,
-      "manifold_markets": [
-        {
-          "title": "Will Trump attack Cuba by the end of his term?",
-          "prob": 0.7956295704314403,
-          "contrib": 6.4,
-          "severity": "geo",
-          "source": "manifold"
-        },
-        {
-          "title": "Will United States bomb Cuba before 2030?",
-          "prob": 0.22105262133939868,
-          "contrib": 6,
-          "severity": "conflict",
           "source": "manifold"
         }
       ],
@@ -414,6 +414,23 @@
           "prob": 0.203642755966794,
           "contrib": 1.6,
           "severity": "geo",
+          "source": "manifold"
+        }
+      ],
+      "sources": [
+        "Manifold"
+      ]
+    },
+    "North Korea": {
+      "score": 1,
+      "acled_score": 0,
+      "manifold_score": 1,
+      "manifold_markets": [
+        {
+          "title": "Will the United States conduct a military strike against North Korea before 2029?",
+          "prob": 0.05,
+          "contrib": 1.4,
+          "severity": "conflict",
           "source": "manifold"
         }
       ],
