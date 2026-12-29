@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T20:35:24.729Z",
+  "timestamp": "2026-12-29T03:27:01.773Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -115,15 +115,22 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.9072657276264479,
-          "contrib": 24.5,
+          "prob": 0.92,
+          "contrib": 24.8,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.6899999999999995,
-          "contrib": 18.6,
+          "prob": 0.7784912231091715,
+          "contrib": 21,
+          "severity": "conflict",
+          "source": "manifold"
+        },
+        {
+          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
+          "prob": 0.5675950214063173,
+          "contrib": 15.3,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -132,13 +139,6 @@
           "prob": 0.45944813646637495,
           "contrib": 14.6,
           "severity": "peace",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.5223322162849023,
-          "contrib": 14.1,
-          "severity": "conflict",
           "source": "manifold"
         }
       ],
@@ -160,8 +160,8 @@
         },
         {
           "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.5223322162849023,
-          "contrib": 14.1,
+          "prob": 0.5675950214063173,
+          "contrib": 15.3,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -191,22 +191,22 @@
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.9072657276264479,
-          "contrib": 24.5,
+          "prob": 0.92,
+          "contrib": 24.8,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US and Iran be at war on January 1st, 2027?",
-          "prob": 0.6899999999999995,
-          "contrib": 18.6,
+          "prob": 0.7784912231091715,
+          "contrib": 21,
           "severity": "conflict",
           "source": "manifold"
         },
         {
           "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.5223322162849023,
-          "contrib": 14.1,
+          "prob": 0.5675950214063173,
+          "contrib": 15.3,
           "severity": "conflict",
           "source": "manifold"
         },
@@ -336,8 +336,8 @@
       "manifold_markets": [
         {
           "title": "Will armed conflict break out between Ethiopia and Eritrea by December 31, 2026?",
-          "prob": 0.28839085665909914,
-          "contrib": 2.3,
+          "prob": 0.28,
+          "contrib": 2.2,
           "severity": "geo",
           "source": "manifold"
         }
@@ -353,8 +353,8 @@
       "manifold_markets": [
         {
           "title": "Will armed conflict break out between Ethiopia and Eritrea by December 31, 2026?",
-          "prob": 0.28839085665909914,
-          "contrib": 2.3,
+          "prob": 0.28,
+          "contrib": 2.2,
           "severity": "geo",
           "source": "manifold"
         }
