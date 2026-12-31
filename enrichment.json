@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T03:22:35.890Z",
+  "timestamp": "2026-12-31T11:53:09.786Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -167,7 +167,7 @@
         },
         {
           "title": "Assembly of  Experts hit by US or Israeli attack in 2026 and at least one cleric dies",
-          "prob": 0.053038714866096744,
+          "prob": 0.0486433950460767,
           "contrib": 0.4,
           "severity": "geo",
           "source": "manifold"
@@ -205,8 +205,8 @@
         },
         {
           "title": "Will China invade any territory of Taiwan before Trump leaves office?",
-          "prob": 0.25649470760752985,
-          "contrib": 12.8,
+          "prob": 0.24000000000000002,
+          "contrib": 12,
           "severity": "major_war",
           "source": "manifold"
         },
@@ -250,8 +250,8 @@
         },
         {
           "title": "Will China invade any territory of Taiwan before Trump leaves office?",
-          "prob": 0.25649470760752985,
-          "contrib": 12.8,
+          "prob": 0.24000000000000002,
+          "contrib": 12,
           "severity": "major_war",
           "source": "manifold"
         },
@@ -295,8 +295,8 @@
         },
         {
           "title": "Will China invade any territory of Taiwan before Trump leaves office?",
-          "prob": 0.25649470760752985,
-          "contrib": 12.8,
+          "prob": 0.24000000000000002,
+          "contrib": 12,
           "severity": "major_war",
           "source": "manifold"
         },
@@ -387,7 +387,7 @@
       "manifold_markets": [
         {
           "title": "Will Hamas actually disarm in 2026?",
-          "prob": 0.024775823720566477,
+          "prob": 0.023637782677477938,
           "contrib": 0.2,
           "severity": "geo",
           "source": "manifold"
