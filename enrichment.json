@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T23:12:25.410Z",
+  "timestamp": "2027-01-02T04:40:38.279Z",
   "sources": {
     "acled": {
       "configured": true,
@@ -7,7 +7,7 @@
     },
     "manifold": {
       "configured": true,
-      "markets": 30
+      "markets": 32
     }
   },
   "countries": {
@@ -102,22 +102,15 @@
       ]
     },
     "Iran": {
-      "score": 72,
+      "score": 65,
       "acled_score": 0,
-      "manifold_score": 72,
+      "manifold_score": 65,
       "manifold_markets": [
         {
           "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
           "prob": 0.21000000000000002,
           "contrib": 50.4,
           "severity": "catastrophic",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.6267067745390962,
-          "contrib": 16.9,
-          "severity": "conflict",
           "source": "manifold"
         },
         {
@@ -135,6 +128,13 @@
           "source": "manifold"
         },
         {
+          "title": "Will the US announce a ceasefire or a halt to its strikes on Iran by Jan 31, 2027?",
+          "prob": 0.8003281466545261,
+          "contrib": 5.4,
+          "severity": "peace",
+          "source": "manifold"
+        },
+        {
           "title": "Will a nuclear bomb be used against Iran before 2030?",
           "prob": 0.0940623774793066,
           "contrib": 2.5,
@@ -147,22 +147,15 @@
       ]
     },
     "Israel": {
-      "score": 62,
+      "score": 51,
       "acled_score": 0,
-      "manifold_score": 62,
+      "manifold_score": 51,
       "manifold_markets": [
         {
           "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
           "prob": 0.21000000000000002,
           "contrib": 50.4,
           "severity": "catastrophic",
-          "source": "manifold"
-        },
-        {
-          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.6267067745390962,
-          "contrib": 16.9,
-          "severity": "conflict",
           "source": "manifold"
         },
         {
@@ -178,9 +171,9 @@
       ]
     },
     "United States": {
-      "score": 86,
+      "score": 83,
       "acled_score": 0,
-      "manifold_score": 86,
+      "manifold_score": 83,
       "manifold_markets": [
         {
           "title": "Will the US or Israel threaten to use nuclear weapons against Iran before 2029?",
@@ -197,13 +190,6 @@
           "source": "manifold"
         },
         {
-          "title": "Will the US or Israel strike Iran’s Pickaxe Mountain nuclear site before Oct 1, 2027?",
-          "prob": 0.6267067745390962,
-          "contrib": 16.9,
-          "severity": "conflict",
-          "source": "manifold"
-        },
-        {
           "title": "Will China invade any territory of Taiwan before Trump leaves office?",
           "prob": 0.24922045983712024,
           "contrib": 12.5,
@@ -214,6 +200,13 @@
           "title": "Will China invade the main island of Taiwan before Trump leaves office?",
           "prob": 0.23634580754029452,
           "contrib": 11.8,
+          "severity": "major_war",
+          "source": "manifold"
+        },
+        {
+          "title": "Will China invade the Kinmen Islands of Taiwan before Trump leaves office?",
+          "prob": 0.23299586109500098,
+          "contrib": 11.6,
           "severity": "major_war",
           "source": "manifold"
         }
@@ -322,6 +315,23 @@
           "prob": 0.23634580754029452,
           "contrib": 11.8,
           "severity": "major_war",
+          "source": "manifold"
+        }
+      ],
+      "sources": [
+        "Manifold"
+      ]
+    },
+    "Cuba": {
+      "score": 2,
+      "acled_score": 0,
+      "manifold_score": 2,
+      "manifold_markets": [
+        {
+          "title": "Will the EU sanction the US over its attacks on Cuba and Iran by the end of March 2027?",
+          "prob": 0.1870313708727506,
+          "contrib": 2.2,
+          "severity": "sanctions",
           "source": "manifold"
         }
       ],
